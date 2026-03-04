@@ -1,0 +1,31 @@
+name: nagish_india
+description: A Flutter app for the Indian version of Nagish.
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  speech_to_text: ^7.3.0
+  flutter_tts: ^3.6.3
+  provider: ^6.0.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  flutter_contacts: ^1.1.6
+  url_launcher: ^6.2.6
+  camera: ^0.11.2
+  google_ml_kit: ^0.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nagish_logo.png
+    - assets/
