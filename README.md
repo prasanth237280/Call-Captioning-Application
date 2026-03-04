@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+Work in Progress
 # nagish_india
 
 A new Flutter project.
@@ -15,6 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
 =======
 # Call-Captioning-Application
 Real-time call captioning application built for the Indian context that converts live phone call speech into text captions. Designed to improve accessibility for individuals with hearing impairments, with support for Indian accents and low-latency transcription.
